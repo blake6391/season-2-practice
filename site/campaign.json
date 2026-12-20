@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "armed": false,
-  "revision": "year-zero",
+  "armed": true,
+  "revision": "5199b9ca523dd2494252ab43",
   "games": [],
   "territories": {
     "P01": {
