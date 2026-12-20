@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "armed": true,
-  "revision": "bc7e060b3f9687bb1549c46c",
+  "revision": "e4d83f6de2eb1ba5d62b679c",
   "games": [
     {
       "id": "001",
@@ -30,6 +30,20 @@
       "sequence": 2,
       "phase": "Season II",
       "site": "M02"
+    },
+    {
+      "id": "003",
+      "a": "orks",
+      "b": "sons",
+      "pa": "Dakota",
+      "pb": "Brian",
+      "sa": 67,
+      "sb": 38,
+      "size": "CP/500",
+      "date": "1/3",
+      "sequence": 3,
+      "phase": "Season II",
+      "site": "M03"
     }
   ],
   "territories": {
@@ -151,9 +165,55 @@
       ]
     },
     "M03": {
-      "status": "unclaimed",
-      "factions": [],
-      "history": []
+      "status": "occupied",
+      "factions": [
+        "Orks"
+      ],
+      "history": [
+        {
+          "status": "occupied",
+          "factions": [
+            "Orks"
+          ],
+          "date": "1/3",
+          "source": "Battle 003",
+          "notes": "Dakota (Orks) defeated Brian (Thousand Sons) 67–38 (CP/500). Battlefield: Sanctum Cathedrale. Orks claims unoccupied ground. Placement: New front.",
+          "chronicle": "",
+          "point": {
+            "x": 420,
+            "y": 255
+          },
+          "participants": [
+            "Orks",
+            "Thousand Sons"
+          ],
+          "score": [
+            67,
+            38
+          ],
+          "size": "CP/500",
+          "sites": [
+            {
+              "id": "M03-003",
+              "faction": "Orks",
+              "stage": 1,
+              "builtAt": 3,
+              "condition": "active",
+              "wins": 1,
+              "x": 580,
+              "y": 372
+            }
+          ],
+          "sequence": 3,
+          "active_ids": [
+            "orks"
+          ],
+          "local_wins": {
+            "orks": 1
+          },
+          "invader_streak": 0
+        }
+      ]
     },
     "M04": {
       "status": "unclaimed",
@@ -234,6 +294,40 @@
       {
         "url": "photos/002-d198e1f7013b0d41fc52.jpg",
         "caption": "Battle 2 · Photograph 4"
+      }
+    ],
+    "Battle 003": [
+      {
+        "url": "photos/003-7d37914cfcdfb64a5077.jpg",
+        "caption": "Battle 3 · Photograph 1"
+      },
+      {
+        "url": "photos/003-73a5b83ea29736dde035.jpg",
+        "caption": "Battle 3 · Photograph 2"
+      },
+      {
+        "url": "photos/003-f3dde589dd8d601e2ac9.jpg",
+        "caption": "Battle 3 · Photograph 3"
+      },
+      {
+        "url": "photos/003-0d2789ec14cf31662c50.jpg",
+        "caption": "Battle 3 · Photograph 4"
+      },
+      {
+        "url": "photos/003-ed8e1f471658af55d8c4.jpg",
+        "caption": "Battle 3 · Photograph 5"
+      },
+      {
+        "url": "photos/003-7cef30b321aa45e423de.jpg",
+        "caption": "Battle 3 · Photograph 6"
+      },
+      {
+        "url": "photos/003-1f62cd05a22474133dee.jpg",
+        "caption": "Battle 3 · Photograph 7"
+      },
+      {
+        "url": "photos/003-1b7a61511abdec0e7a4e.jpg",
+        "caption": "Battle 3 · Photograph 8"
       }
     ]
   }
