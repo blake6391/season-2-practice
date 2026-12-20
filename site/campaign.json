@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "armed": true,
-  "revision": "b2539027a7218a44f9fcc308",
+  "revision": "38b2bd79514de39a4e9ce827",
   "games": [
     {
       "id": "001",
@@ -134,8 +134,28 @@
   "photos": {
     "Battle 001": [
       {
-        "url": "photos/001-c080cce94942da68911f.jpg",
+        "url": "photos/001-74359e5513b75b396bf0.jpg",
         "caption": "Battle 1 · Photograph 1"
+      },
+      {
+        "url": "photos/001-6e9f1e7ee5ba990de617.jpg",
+        "caption": "Battle 1 · Photograph 2"
+      },
+      {
+        "url": "photos/001-9ac8ea7f5c1a656c784d.jpg",
+        "caption": "Battle 1 · Photograph 3"
+      },
+      {
+        "url": "photos/001-172ef789703c0b96e939.jpg",
+        "caption": "Battle 1 · Photograph 4"
+      },
+      {
+        "url": "photos/001-0634f594a5f11ab745ee.jpg",
+        "caption": "Battle 1 · Photograph 5"
+      },
+      {
+        "url": "photos/001-c080cce94942da68911f.jpg",
+        "caption": "Battle 1 · Photograph 6"
       }
     ]
   }
