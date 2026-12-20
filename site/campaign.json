@@ -1,8 +1,23 @@
 {
   "schema": 1,
   "armed": true,
-  "revision": "5199b9ca523dd2494252ab43",
-  "games": [],
+  "revision": "b2539027a7218a44f9fcc308",
+  "games": [
+    {
+      "id": "001",
+      "a": "templars",
+      "b": "sons",
+      "pa": "Garrett",
+      "pb": "Brian",
+      "sa": 88,
+      "sb": 32,
+      "size": "1000",
+      "date": "1/1",
+      "sequence": 1,
+      "phase": "Season II",
+      "site": "M01"
+    }
+  ],
   "territories": {
     "P01": {
       "status": "unclaimed",
@@ -20,9 +35,55 @@
       "history": []
     },
     "M01": {
-      "status": "unclaimed",
-      "factions": [],
-      "history": []
+      "status": "occupied",
+      "factions": [
+        "Black Templars"
+      ],
+      "history": [
+        {
+          "status": "occupied",
+          "factions": [
+            "Black Templars"
+          ],
+          "date": "1/1",
+          "source": "Battle 001",
+          "notes": "Garrett (Black Templars) defeated Brian (Thousand Sons) 88–32 (1000). Battlefield: Aeternum Prime. Black Templars claims unoccupied ground. Placement: New front.",
+          "chronicle": "",
+          "point": {
+            "x": 315,
+            "y": 210
+          },
+          "participants": [
+            "Black Templars",
+            "Thousand Sons"
+          ],
+          "score": [
+            88,
+            32
+          ],
+          "size": "1000",
+          "sites": [
+            {
+              "id": "M01-001",
+              "faction": "Black Templars",
+              "stage": 1,
+              "builtAt": 1,
+              "condition": "active",
+              "wins": 1,
+              "x": 469,
+              "y": 247
+            }
+          ],
+          "sequence": 1,
+          "active_ids": [
+            "templars"
+          ],
+          "local_wins": {
+            "templars": 1
+          },
+          "invader_streak": 0
+        }
+      ]
     },
     "M02": {
       "status": "unclaimed",
@@ -70,5 +131,12 @@
       "history": []
     }
   },
-  "photos": {}
+  "photos": {
+    "Battle 001": [
+      {
+        "url": "photos/001-c080cce94942da68911f.jpg",
+        "caption": "Battle 1 · Photograph 1"
+      }
+    ]
+  }
 }
