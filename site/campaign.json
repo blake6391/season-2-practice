@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "armed": true,
-  "revision": "38b2bd79514de39a4e9ce827",
+  "revision": "bc7e060b3f9687bb1549c46c",
   "games": [
     {
       "id": "001",
@@ -16,6 +16,20 @@
       "sequence": 1,
       "phase": "Season II",
       "site": "M01"
+    },
+    {
+      "id": "002",
+      "a": "blood",
+      "b": "sons",
+      "pa": "Garrett",
+      "pb": "Brian",
+      "sa": 61,
+      "sb": 41,
+      "size": "1000",
+      "date": "1/2",
+      "sequence": 2,
+      "phase": "Season II",
+      "site": "M02"
     }
   ],
   "territories": {
@@ -86,9 +100,55 @@
       ]
     },
     "M02": {
-      "status": "unclaimed",
-      "factions": [],
-      "history": []
+      "status": "occupied",
+      "factions": [
+        "Blood Angels"
+      ],
+      "history": [
+        {
+          "status": "occupied",
+          "factions": [
+            "Blood Angels"
+          ],
+          "date": "1/2",
+          "source": "Battle 002",
+          "notes": "Garrett (Blood Angels) defeated Brian (Thousand Sons) 61–41 (1000). Battlefield: Dominus Spire Complex. Blood Angels claims unoccupied ground. Placement: New front.",
+          "chronicle": "",
+          "point": {
+            "x": 550,
+            "y": 145
+          },
+          "participants": [
+            "Blood Angels",
+            "Thousand Sons"
+          ],
+          "score": [
+            61,
+            41
+          ],
+          "size": "1000",
+          "sites": [
+            {
+              "id": "M02-002",
+              "faction": "Blood Angels",
+              "stage": 1,
+              "builtAt": 2,
+              "condition": "active",
+              "wins": 1,
+              "x": 367,
+              "y": 339
+            }
+          ],
+          "sequence": 2,
+          "active_ids": [
+            "blood"
+          ],
+          "local_wins": {
+            "blood": 1
+          },
+          "invader_streak": 0
+        }
+      ]
     },
     "M03": {
       "status": "unclaimed",
@@ -156,6 +216,24 @@
       {
         "url": "photos/001-c080cce94942da68911f.jpg",
         "caption": "Battle 1 · Photograph 6"
+      }
+    ],
+    "Battle 002": [
+      {
+        "url": "photos/002-227d8d53afdbdb9c4bd7.jpg",
+        "caption": "Battle 2 · Photograph 1"
+      },
+      {
+        "url": "photos/002-7d8b8951a76ea7e8d501.jpg",
+        "caption": "Battle 2 · Photograph 2"
+      },
+      {
+        "url": "photos/002-d46b8c48be6d4494192d.jpg",
+        "caption": "Battle 2 · Photograph 3"
+      },
+      {
+        "url": "photos/002-d198e1f7013b0d41fc52.jpg",
+        "caption": "Battle 2 · Photograph 4"
       }
     ]
   }
