@@ -1,0 +1,459 @@
+{
+  "sectors": {
+    "P01": {
+      "name": "The Ferrum Basin",
+      "world": "primus",
+      "path": "M600.00 30.00 L600.00 0.00 L0.00 0.00 L0.00 110.00 L85.00 145.00 L145.00 100.00 L205.00 125.00 L270.00 83.00 L330.00 105.00 L410.00 52.00 L480.00 72.00 L600.00 30.00Z",
+      "landmarks": [
+        {
+          "name": "Ferrum Extractor Complex",
+          "x": 155,
+          "y": 310
+        },
+        {
+          "name": "Abyssal Quarry",
+          "x": 510,
+          "y": 120
+        }
+      ],
+      "neighbors": [
+        "P02",
+        "P03"
+      ]
+    },
+    "P02": {
+      "name": "The Cinder Wastes",
+      "world": "primus",
+      "path": "M0.00 110.00 L0.00 300.00 L195.00 300.00 L220.00 245.00 L175.00 200.00 L255.00 165.00 L270.00 83.00 L205.00 125.00 L145.00 100.00 L85.00 145.00 L0.00 110.00Z",
+      "landmarks": [
+        {
+          "name": "Cinder Spire Refinery",
+          "x": 630,
+          "y": 130
+        },
+        {
+          "name": "The Black Glass Flats",
+          "x": 300,
+          "y": 385
+        }
+      ],
+      "neighbors": [
+        "P01",
+        "P03"
+      ]
+    },
+    "P03": {
+      "name": "The Helix Manufactorum",
+      "world": "primus",
+      "path": "M195.00 300.00 L600.00 300.00 L600.00 30.00 L480.00 72.00 L410.00 52.00 L330.00 105.00 L270.00 83.00 L255.00 165.00 L175.00 200.00 L220.00 245.00 L195.00 300.00Z",
+      "landmarks": [
+        {
+          "name": "Helix Sigma Manufactory",
+          "x": 400,
+          "y": 205
+        },
+        {
+          "name": "The Foundry Viaduct",
+          "x": 700,
+          "y": 390
+        }
+      ],
+      "neighbors": [
+        "P01",
+        "P02"
+      ]
+    },
+    "M01": {
+      "name": "Hive Aeternum",
+      "world": "magna",
+      "path": "M200.00 0.00 L0.00 0.00 L0.00 195.00 L100.00 175.00 L180.00 210.00 L250.00 150.00 L245.00 105.00 L185.00 65.00 L200.00 0.00Z",
+      "landmarks": [
+        {
+          "name": "Aeternum Prime",
+          "x": 315,
+          "y": 210
+        },
+        {
+          "name": "The Sunken Transit Concourse",
+          "x": 570,
+          "y": 380
+        }
+      ],
+      "neighbors": [
+        "M02",
+        "M03"
+      ]
+    },
+    "M02": {
+      "name": "Hive Dominus",
+      "world": "magna",
+      "path": "M600.00 150.00 L600.00 0.00 L200.00 0.00 L185.00 65.00 L245.00 105.00 L250.00 150.00 L340.00 170.00 L410.00 125.00 L490.00 170.00 L600.00 150.00Z",
+      "landmarks": [
+        {
+          "name": "Dominus Spire Complex",
+          "x": 550,
+          "y": 145
+        },
+        {
+          "name": "The Obsidian Forum",
+          "x": 235,
+          "y": 325
+        }
+      ],
+      "neighbors": [
+        "M01",
+        "M03",
+        "M04"
+      ]
+    },
+    "M03": {
+      "name": "The Cathedral District",
+      "world": "magna",
+      "path": "M0.00 195.00 L0.00 300.00 L440.00 300.00 L460.00 245.00 L400.00 210.00 L340.00 170.00 L250.00 150.00 L180.00 210.00 L100.00 175.00 L0.00 195.00Z",
+      "landmarks": [
+        {
+          "name": "Sanctum Cathedrale",
+          "x": 420,
+          "y": 255
+        },
+        {
+          "name": "Processional Causeway",
+          "x": 420,
+          "y": 405
+        }
+      ],
+      "neighbors": [
+        "M01",
+        "M02",
+        "M04"
+      ]
+    },
+    "M04": {
+      "name": "The Bastion Marches",
+      "world": "magna",
+      "path": "M440.00 300.00 L600.00 300.00 L600.00 150.00 L490.00 170.00 L410.00 125.00 L340.00 170.00 L400.00 210.00 L460.00 245.00 L440.00 300.00Z",
+      "landmarks": [
+        {
+          "name": "Bastion IX",
+          "x": 235,
+          "y": 165
+        },
+        {
+          "name": "The Rampart Gate",
+          "x": 650,
+          "y": 240
+        }
+      ],
+      "neighbors": [
+        "M02",
+        "M03"
+      ]
+    },
+    "T01": {
+      "name": "The Meridian Plains",
+      "world": "tertius",
+      "path": "M75.00 0.00 L0.00 0.00 L0.00 300.00 L250.00 300.00 L175.00 230.00 L220.00 185.00 L170.00 135.00 L90.00 90.00 L125.00 45.00 L75.00 0.00Z",
+      "landmarks": [
+        {
+          "name": "Meridian Agri-Complex",
+          "x": 135,
+          "y": 165
+        },
+        {
+          "name": "The Harvest Weir",
+          "x": 630,
+          "y": 370
+        }
+      ],
+      "neighbors": [
+        "T02",
+        "T03"
+      ]
+    },
+    "T02": {
+      "name": "The Gloamwood",
+      "world": "tertius",
+      "path": "M600.00 205.00 L600.00 0.00 L75.00 0.00 L125.00 45.00 L90.00 90.00 L170.00 135.00 L220.00 185.00 L300.00 200.00 L385.00 145.00 L440.00 190.00 L520.00 220.00 L600.00 205.00Z",
+      "landmarks": [
+        {
+          "name": "Gloamwood Enclave",
+          "x": 590,
+          "y": 315
+        },
+        {
+          "name": "The Rootbound Crossing",
+          "x": 300,
+          "y": 115
+        }
+      ],
+      "neighbors": [
+        "T01",
+        "T03"
+      ]
+    },
+    "T03": {
+      "name": "The Severan Delta",
+      "world": "tertius",
+      "path": "M250.00 300.00 L600.00 300.00 L600.00 205.00 L520.00 220.00 L440.00 190.00 L385.00 145.00 L300.00 200.00 L220.00 185.00 L175.00 230.00 L250.00 300.00Z",
+      "landmarks": [
+        {
+          "name": "Severan Processing Delta",
+          "x": 230,
+          "y": 385
+        },
+        {
+          "name": "The Drowned Lock",
+          "x": 680,
+          "y": 145
+        }
+      ],
+      "neighbors": [
+        "T01",
+        "T02"
+      ]
+    },
+    "Q01": {
+      "name": "The Borealis Shelf",
+      "world": "quartus",
+      "path": "M600.00 110.00 L600.00 0.00 L0.00 0.00 L0.00 65.00 L110.00 100.00 L165.00 75.00 L230.00 115.00 L310.00 95.00 L395.00 130.00 L490.00 85.00 L600.00 110.00Z",
+      "landmarks": [
+        {
+          "name": "Borealis Research Station",
+          "x": 625,
+          "y": 125
+        },
+        {
+          "name": "The Fracture Shelf",
+          "x": 325,
+          "y": 350
+        }
+      ],
+      "neighbors": [
+        "Q02"
+      ]
+    },
+    "Q02": {
+      "name": "The Obsidian Range",
+      "world": "quartus",
+      "path": "M0.00 65.00 L0.00 220.00 L100.00 185.00 L185.00 225.00 L280.00 180.00 L370.00 215.00 L450.00 170.00 L530.00 200.00 L600.00 170.00 L600.00 110.00 L490.00 85.00 L395.00 130.00 L310.00 95.00 L230.00 115.00 L165.00 75.00 L110.00 100.00 L0.00 65.00Z",
+      "landmarks": [
+        {
+          "name": "Obsidian Listening Post",
+          "x": 210,
+          "y": 245
+        },
+        {
+          "name": "The Widow Pass",
+          "x": 635,
+          "y": 165
+        }
+      ],
+      "neighbors": [
+        "Q01",
+        "Q03"
+      ]
+    },
+    "Q03": {
+      "name": "The Terminus Expanse",
+      "world": "quartus",
+      "path": "M0.00 220.00 L0.00 300.00 L600.00 300.00 L600.00 170.00 L530.00 200.00 L450.00 170.00 L370.00 215.00 L280.00 180.00 L185.00 225.00 L100.00 185.00 L0.00 220.00Z",
+      "landmarks": [
+        {
+          "name": "Terminus Excavation Site",
+          "x": 390,
+          "y": 370
+        },
+        {
+          "name": "The White Scar",
+          "x": 130,
+          "y": 105
+        }
+      ],
+      "neighbors": [
+        "Q02"
+      ]
+    }
+  },
+  "factions": {
+    "sisters": {
+      "name": "Adepta Sororitas",
+      "type": "Ecclesiarchal warship",
+      "color": "#e3d3b6"
+    },
+    "sons": {
+      "name": "Thousand Sons",
+      "type": "Sorcerous grand cruiser",
+      "color": "#58c8df"
+    },
+    "eaters": {
+      "name": "World Eaters",
+      "type": "Armoured assault cruiser",
+      "color": "#e88a5b"
+    },
+    "blood": {
+      "name": "Blood Angels",
+      "type": "Strike cruiser",
+      "color": "#d84e52"
+    },
+    "orks": {
+      "name": "Orks",
+      "type": "Ramshackle kroozer",
+      "color": "#a4c37a"
+    },
+    "children": {
+      "name": "Emperor's Children",
+      "type": "Chaos cruiser",
+      "color": "#c575bf"
+    },
+    "templars": {
+      "name": "Black Templars",
+      "type": "Gothic battle barge",
+      "color": "#c6c4b9"
+    },
+    "tyranids": {
+      "name": "Tyranids",
+      "type": "Bio-ship",
+      "color": "#c887ca"
+    },
+    "votann": {
+      "name": "Leagues of Votann",
+      "type": "Kin voidship",
+      "color": "#d0a36c"
+    },
+    "gsc": {
+      "name": "Genestealer Cults",
+      "type": "Converted void transport",
+      "color": "#ad8ac7"
+    },
+    "tau": {
+      "name": "T’au Empire",
+      "type": "Protector-style warship",
+      "color": "#caaf78"
+    },
+    "csm": {
+      "name": "Chaos Space Marines",
+      "type": "Chaos warship",
+      "color": "#ab8a72"
+    },
+    "salamanders": {
+      "name": "Salamanders",
+      "type": "Imperial strike cruiser",
+      "color": "#52a568"
+    },
+    "fists": {
+      "name": "Imperial Fists",
+      "type": "Imperial strike cruiser",
+      "color": "#e6c34b"
+    },
+    "custodes": {
+      "name": "Adeptus Custodes",
+      "type": "Custodian warship",
+      "color": "#e6bf6e"
+    },
+    "knights": {
+      "name": "Chaos Knights",
+      "type": "Chaos transport",
+      "color": "#997b9a"
+    },
+    "dark": {
+      "name": "Dark Angels",
+      "type": "Gothic strike cruiser",
+      "color": "#489d76"
+    },
+    "raven": {
+      "name": "Raven Guard",
+      "type": "Stealth strike cruiser",
+      "color": "#9ea5b5"
+    },
+    "necrons": {
+      "name": "Necrons",
+      "type": "Crescent warship",
+      "color": "#8bdf8d"
+    },
+    "guard": {
+      "name": "Astra Militarum",
+      "type": "Imperial Navy warship",
+      "color": "#a4a78d"
+    },
+    "white": {
+      "name": "White Scars",
+      "type": "Astartes strike cruiser",
+      "color": "#dfd7c8"
+    },
+    "aeldari": {
+      "name": "Aeldari",
+      "type": "Aeldari voidship",
+      "color": "#ce9b9c"
+    },
+    "marines": {
+      "name": "Space Marines",
+      "type": "Astartes strike cruiser",
+      "color": "#819dbb"
+    },
+    "imperial_knights": {
+      "name": "Imperial Knights",
+      "type": "Household transport",
+      "color": "#c8ab71"
+    },
+    "ultramarines": {
+      "name": "Ultramarines",
+      "type": "Fleet contact",
+      "color": "#224b80"
+    },
+    "deathwatch": {
+      "name": "Deathwatch",
+      "type": "Fleet contact",
+      "color": "#202329"
+    },
+    "grey_knights": {
+      "name": "Grey Knights",
+      "type": "Fleet contact",
+      "color": "#535e68"
+    },
+    "iron_hands": {
+      "name": "Iron Hands",
+      "type": "Fleet contact",
+      "color": "#282b30"
+    },
+    "space_wolves": {
+      "name": "Space Wolves",
+      "type": "Fleet contact",
+      "color": "#536e82"
+    },
+    "adeptus_mechanicus": {
+      "name": "Adeptus Mechanicus",
+      "type": "Fleet contact",
+      "color": "#6e2827"
+    },
+    "imperial_agents": {
+      "name": "Imperial Agents",
+      "type": "Fleet contact",
+      "color": "#552c30"
+    },
+    "chaos_daemons": {
+      "name": "Chaos Daemons",
+      "type": "Fleet contact",
+      "color": "#442d35"
+    },
+    "death_guard": {
+      "name": "Death Guard",
+      "type": "Fleet contact",
+      "color": "#535c35"
+    },
+    "drukhari": {
+      "name": "Drukhari",
+      "type": "Fleet contact",
+      "color": "#233b39"
+    },
+    "harlequins": {
+      "name": "Harlequins",
+      "type": "Fleet contact",
+      "color": "#34304b"
+    },
+    "ynnari": {
+      "name": "Ynnari",
+      "type": "Fleet contact",
+      "color": "#5b2937"
+    }
+  }
+}

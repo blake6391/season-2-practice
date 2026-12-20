@@ -1,0 +1,873 @@
+{
+  "unique_designs": 204,
+  "aliases": {
+    "Harlequins": "Aeldari",
+    "Ynnari": "Aeldari"
+  },
+  "assets": {
+    "Adeptus Custodes|1|active": {
+      "src": "assets/adeptus_custodes_stage_1_active.png",
+      "ratio": 0.6227758007117438
+    },
+    "Adeptus Custodes|1|ruined": {
+      "src": "assets/adeptus_custodes_stage_1_ruined.png",
+      "ratio": 0.583916083916084
+    },
+    "Adeptus Custodes|2|active": {
+      "src": "assets/adeptus_custodes_stage_2_active.png",
+      "ratio": 0.6416938110749185
+    },
+    "Adeptus Custodes|2|ruined": {
+      "src": "assets/adeptus_custodes_stage_2_ruined.png",
+      "ratio": 0.608346709470305
+    },
+    "Adeptus Custodes|3|active": {
+      "src": "assets/adeptus_custodes_stage_3_active.png",
+      "ratio": 0.8519108280254777
+    },
+    "Adeptus Custodes|3|ruined": {
+      "src": "assets/adeptus_custodes_stage_3_ruined.png",
+      "ratio": 0.8230647709320695
+    },
+    "Adeptus Mechanicus|1|active": {
+      "src": "assets/adeptus_mechanicus_stage_1_active.png",
+      "ratio": 0.7818181818181819
+    },
+    "Adeptus Mechanicus|1|ruined": {
+      "src": "assets/adeptus_mechanicus_stage_1_ruined.png",
+      "ratio": 0.7240704500978473
+    },
+    "Adeptus Mechanicus|2|active": {
+      "src": "assets/adeptus_mechanicus_stage_2_active.png",
+      "ratio": 0.6809605488850772
+    },
+    "Adeptus Mechanicus|2|ruined": {
+      "src": "assets/adeptus_mechanicus_stage_2_ruined.png",
+      "ratio": 0.6110183639398998
+    },
+    "Adeptus Mechanicus|3|active": {
+      "src": "assets/adeptus_mechanicus_stage_3_active.png",
+      "ratio": 0.8009868421052632
+    },
+    "Adeptus Mechanicus|3|ruined": {
+      "src": "assets/adeptus_mechanicus_stage_3_ruined.png",
+      "ratio": 0.7463175122749591
+    },
+    "Aeldari|1|active": {
+      "src": "assets/aeldari_stage_1_active.png",
+      "ratio": 0.5795246800731262
+    },
+    "Aeldari|1|ruined": {
+      "src": "assets/aeldari_stage_1_ruined.png",
+      "ratio": 0.575591985428051
+    },
+    "Aeldari|2|active": {
+      "src": "assets/aeldari_stage_2_active.png",
+      "ratio": 0.5389948006932409
+    },
+    "Aeldari|2|ruined": {
+      "src": "assets/aeldari_stage_2_ruined.png",
+      "ratio": 0.5268630849220104
+    },
+    "Aeldari|3|active": {
+      "src": "assets/aeldari_stage_3_active.png",
+      "ratio": 0.703125
+    },
+    "Aeldari|3|ruined": {
+      "src": "assets/aeldari_stage_3_ruined.png",
+      "ratio": 0.6176470588235294
+    },
+    "Astra Militarum|1|active": {
+      "src": "assets/astra_militarum_stage_1_active.png",
+      "ratio": 0.5632183908045977
+    },
+    "Astra Militarum|1|ruined": {
+      "src": "assets/astra_militarum_stage_1_ruined.png",
+      "ratio": 0.547923322683706
+    },
+    "Astra Militarum|2|active": {
+      "src": "assets/astra_militarum_stage_2_active.png",
+      "ratio": 0.6971235194585449
+    },
+    "Astra Militarum|2|ruined": {
+      "src": "assets/astra_militarum_stage_2_ruined.png",
+      "ratio": 0.6233108108108109
+    },
+    "Astra Militarum|3|active": {
+      "src": "assets/astra_militarum_stage_3_active.png",
+      "ratio": 0.64171974522293
+    },
+    "Astra Militarum|3|ruined": {
+      "src": "assets/astra_militarum_stage_3_ruined.png",
+      "ratio": 0.5881435257410297
+    },
+    "Black Templars|1|active": {
+      "src": "assets/black_templars_stage_1_active.png",
+      "ratio": 0.5887372013651877
+    },
+    "Black Templars|1|ruined": {
+      "src": "assets/black_templars_stage_1_ruined.png",
+      "ratio": 0.5680672268907563
+    },
+    "Black Templars|2|active": {
+      "src": "assets/black_templars_stage_2_active.png",
+      "ratio": 0.6677740863787376
+    },
+    "Black Templars|2|ruined": {
+      "src": "assets/black_templars_stage_2_ruined.png",
+      "ratio": 0.6225490196078431
+    },
+    "Black Templars|3|active": {
+      "src": "assets/black_templars_stage_3_active.png",
+      "ratio": 0.7398753894080997
+    },
+    "Black Templars|3|ruined": {
+      "src": "assets/black_templars_stage_3_ruined.png",
+      "ratio": 0.698170731707317
+    },
+    "Blood Angels|1|active": {
+      "src": "assets/blood_angels_stage_1_active.png",
+      "ratio": 0.5967479674796748
+    },
+    "Blood Angels|1|ruined": {
+      "src": "assets/blood_angels_stage_1_ruined.png",
+      "ratio": 0.5830618892508144
+    },
+    "Blood Angels|2|active": {
+      "src": "assets/blood_angels_stage_2_active.png",
+      "ratio": 0.6087636932707355
+    },
+    "Blood Angels|2|ruined": {
+      "src": "assets/blood_angels_stage_2_ruined.png",
+      "ratio": 0.5771604938271605
+    },
+    "Blood Angels|3|active": {
+      "src": "assets/blood_angels_stage_3_active.png",
+      "ratio": 0.7844961240310078
+    },
+    "Blood Angels|3|ruined": {
+      "src": "assets/blood_angels_stage_3_ruined.png",
+      "ratio": 0.7013574660633484
+    },
+    "Chaos Daemons|1|active": {
+      "src": "assets/chaos_daemons_stage_1_active.png",
+      "ratio": 0.5668549905838042
+    },
+    "Chaos Daemons|1|ruined": {
+      "src": "assets/chaos_daemons_stage_1_ruined.png",
+      "ratio": 0.5263157894736842
+    },
+    "Chaos Daemons|2|active": {
+      "src": "assets/chaos_daemons_stage_2_active.png",
+      "ratio": 0.6278659611992945
+    },
+    "Chaos Daemons|2|ruined": {
+      "src": "assets/chaos_daemons_stage_2_ruined.png",
+      "ratio": 0.5836177474402731
+    },
+    "Chaos Daemons|3|active": {
+      "src": "assets/chaos_daemons_stage_3_active.png",
+      "ratio": 0.6677685950413224
+    },
+    "Chaos Daemons|3|ruined": {
+      "src": "assets/chaos_daemons_stage_3_ruined.png",
+      "ratio": 0.595
+    },
+    "Chaos Knights|1|active": {
+      "src": "assets/chaos_knights_stage_1_active.png",
+      "ratio": 0.577490774907749
+    },
+    "Chaos Knights|1|ruined": {
+      "src": "assets/chaos_knights_stage_1_ruined.png",
+      "ratio": 0.5414551607445008
+    },
+    "Chaos Knights|2|active": {
+      "src": "assets/chaos_knights_stage_2_active.png",
+      "ratio": 0.5755517826825127
+    },
+    "Chaos Knights|2|ruined": {
+      "src": "assets/chaos_knights_stage_2_ruined.png",
+      "ratio": 0.5363036303630363
+    },
+    "Chaos Knights|3|active": {
+      "src": "assets/chaos_knights_stage_3_active.png",
+      "ratio": 0.6068642745709828
+    },
+    "Chaos Knights|3|ruined": {
+      "src": "assets/chaos_knights_stage_3_ruined.png",
+      "ratio": 0.5655487804878049
+    },
+    "Chaos Space Marines|1|active": {
+      "src": "assets/chaos_space_marines_stage_1_active.png",
+      "ratio": 0.5719424460431655
+    },
+    "Chaos Space Marines|1|ruined": {
+      "src": "assets/chaos_space_marines_stage_1_ruined.png",
+      "ratio": 0.519434628975265
+    },
+    "Chaos Space Marines|2|active": {
+      "src": "assets/chaos_space_marines_stage_2_active.png",
+      "ratio": 0.5214285714285715
+    },
+    "Chaos Space Marines|2|ruined": {
+      "src": "assets/chaos_space_marines_stage_2_ruined.png",
+      "ratio": 0.48663101604278075
+    },
+    "Chaos Space Marines|3|active": {
+      "src": "assets/chaos_space_marines_stage_3_active.png",
+      "ratio": 0.6180758017492711
+    },
+    "Chaos Space Marines|3|ruined": {
+      "src": "assets/chaos_space_marines_stage_3_ruined.png",
+      "ratio": 0.5851216022889842
+    },
+    "Dark Angels|1|active": {
+      "src": "assets/dark_angels_stage_1_active.png",
+      "ratio": 0.6053962900505903
+    },
+    "Dark Angels|1|ruined": {
+      "src": "assets/dark_angels_stage_1_ruined.png",
+      "ratio": 0.5693069306930693
+    },
+    "Dark Angels|2|active": {
+      "src": "assets/dark_angels_stage_2_active.png",
+      "ratio": 0.6634304207119741
+    },
+    "Dark Angels|2|ruined": {
+      "src": "assets/dark_angels_stage_2_ruined.png",
+      "ratio": 0.589622641509434
+    },
+    "Dark Angels|3|active": {
+      "src": "assets/dark_angels_stage_3_active.png",
+      "ratio": 0.710077519379845
+    },
+    "Dark Angels|3|ruined": {
+      "src": "assets/dark_angels_stage_3_ruined.png",
+      "ratio": 0.703076923076923
+    },
+    "Death Guard|1|active": {
+      "src": "assets/death_guard_stage_1_active.png",
+      "ratio": 0.548689138576779
+    },
+    "Death Guard|1|ruined": {
+      "src": "assets/death_guard_stage_1_ruined.png",
+      "ratio": 0.5125448028673835
+    },
+    "Death Guard|2|active": {
+      "src": "assets/death_guard_stage_2_active.png",
+      "ratio": 0.6119133574007221
+    },
+    "Death Guard|2|ruined": {
+      "src": "assets/death_guard_stage_2_ruined.png",
+      "ratio": 0.5474576271186441
+    },
+    "Death Guard|3|active": {
+      "src": "assets/death_guard_stage_3_active.png",
+      "ratio": 0.6298076923076923
+    },
+    "Death Guard|3|ruined": {
+      "src": "assets/death_guard_stage_3_ruined.png",
+      "ratio": 0.5725308641975309
+    },
+    "Deathwatch|1|active": {
+      "src": "assets/deathwatch_stage_1_active.png",
+      "ratio": 0.6341059602649006
+    },
+    "Deathwatch|1|ruined": {
+      "src": "assets/deathwatch_stage_1_ruined.png",
+      "ratio": 0.5993377483443708
+    },
+    "Deathwatch|2|active": {
+      "src": "assets/deathwatch_stage_2_active.png",
+      "ratio": 0.6056782334384858
+    },
+    "Deathwatch|2|ruined": {
+      "src": "assets/deathwatch_stage_2_ruined.png",
+      "ratio": 0.5698757763975155
+    },
+    "Deathwatch|3|active": {
+      "src": "assets/deathwatch_stage_3_active.png",
+      "ratio": 0.7125382262996942
+    },
+    "Deathwatch|3|ruined": {
+      "src": "assets/deathwatch_stage_3_ruined.png",
+      "ratio": 0.6484018264840182
+    },
+    "Drukhari|1|active": {
+      "src": "assets/drukhari_stage_1_active.png",
+      "ratio": 0.5316666666666666
+    },
+    "Drukhari|1|ruined": {
+      "src": "assets/drukhari_stage_1_ruined.png",
+      "ratio": 0.4896988906497623
+    },
+    "Drukhari|2|active": {
+      "src": "assets/drukhari_stage_2_active.png",
+      "ratio": 0.550561797752809
+    },
+    "Drukhari|2|ruined": {
+      "src": "assets/drukhari_stage_2_ruined.png",
+      "ratio": 0.5353697749196141
+    },
+    "Drukhari|3|active": {
+      "src": "assets/drukhari_stage_3_active.png",
+      "ratio": 0.6087662337662337
+    },
+    "Drukhari|3|ruined": {
+      "src": "assets/drukhari_stage_3_ruined.png",
+      "ratio": 0.5691823899371069
+    },
+    "Emperor's Children|1|active": {
+      "src": "assets/emperors_children_stage_1_active.png",
+      "ratio": 0.6291913214990138
+    },
+    "Emperor's Children|1|ruined": {
+      "src": "assets/emperors_children_stage_1_ruined.png",
+      "ratio": 0.5727611940298507
+    },
+    "Emperor's Children|2|active": {
+      "src": "assets/emperors_children_stage_2_active.png",
+      "ratio": 0.5407801418439716
+    },
+    "Emperor's Children|2|ruined": {
+      "src": "assets/emperors_children_stage_2_ruined.png",
+      "ratio": 0.49230769230769234
+    },
+    "Emperor's Children|3|active": {
+      "src": "assets/emperors_children_stage_3_active.png",
+      "ratio": 0.6077265973254086
+    },
+    "Emperor's Children|3|ruined": {
+      "src": "assets/emperors_children_stage_3_ruined.png",
+      "ratio": 0.557774607703281
+    },
+    "Genestealer Cults|1|active": {
+      "src": "assets/genestealer_cults_stage_1_active.png",
+      "ratio": 0.508100147275405
+    },
+    "Genestealer Cults|1|ruined": {
+      "src": "assets/genestealer_cults_stage_1_ruined.png",
+      "ratio": 0.4947209653092006
+    },
+    "Genestealer Cults|2|active": {
+      "src": "assets/genestealer_cults_stage_2_active.png",
+      "ratio": 0.5103857566765578
+    },
+    "Genestealer Cults|2|ruined": {
+      "src": "assets/genestealer_cults_stage_2_ruined.png",
+      "ratio": 0.5135135135135135
+    },
+    "Genestealer Cults|3|active": {
+      "src": "assets/genestealer_cults_stage_3_active.png",
+      "ratio": 0.5441988950276243
+    },
+    "Genestealer Cults|3|ruined": {
+      "src": "assets/genestealer_cults_stage_3_ruined.png",
+      "ratio": 0.5249307479224377
+    },
+    "Grey Knights|1|active": {
+      "src": "assets/grey_knights_stage_1_active.png",
+      "ratio": 0.6218487394957983
+    },
+    "Grey Knights|1|ruined": {
+      "src": "assets/grey_knights_stage_1_ruined.png",
+      "ratio": 0.5628140703517588
+    },
+    "Grey Knights|2|active": {
+      "src": "assets/grey_knights_stage_2_active.png",
+      "ratio": 0.6386138613861386
+    },
+    "Grey Knights|2|ruined": {
+      "src": "assets/grey_knights_stage_2_ruined.png",
+      "ratio": 0.6194398682042833
+    },
+    "Grey Knights|3|active": {
+      "src": "assets/grey_knights_stage_3_active.png",
+      "ratio": 0.7163009404388715
+    },
+    "Grey Knights|3|ruined": {
+      "src": "assets/grey_knights_stage_3_ruined.png",
+      "ratio": 0.6813353566009105
+    },
+    "Imperial Agents|1|active": {
+      "src": "assets/imperial_agents_stage_1_active.png",
+      "ratio": 0.5845323741007195
+    },
+    "Imperial Agents|1|ruined": {
+      "src": "assets/imperial_agents_stage_1_ruined.png",
+      "ratio": 0.5669565217391305
+    },
+    "Imperial Agents|2|active": {
+      "src": "assets/imperial_agents_stage_2_active.png",
+      "ratio": 0.5427631578947368
+    },
+    "Imperial Agents|2|ruined": {
+      "src": "assets/imperial_agents_stage_2_ruined.png",
+      "ratio": 0.5105008077544426
+    },
+    "Imperial Agents|3|active": {
+      "src": "assets/imperial_agents_stage_3_active.png",
+      "ratio": 0.5305851063829787
+    },
+    "Imperial Agents|3|ruined": {
+      "src": "assets/imperial_agents_stage_3_ruined.png",
+      "ratio": 0.4913907284768212
+    },
+    "Imperial Fists|1|active": {
+      "src": "assets/imperial_fists_stage_1_active.png",
+      "ratio": 0.5548281505728314
+    },
+    "Imperial Fists|1|ruined": {
+      "src": "assets/imperial_fists_stage_1_ruined.png",
+      "ratio": 0.5170731707317073
+    },
+    "Imperial Fists|2|active": {
+      "src": "assets/imperial_fists_stage_2_active.png",
+      "ratio": 0.6221864951768489
+    },
+    "Imperial Fists|2|ruined": {
+      "src": "assets/imperial_fists_stage_2_ruined.png",
+      "ratio": 0.5942492012779552
+    },
+    "Imperial Fists|3|active": {
+      "src": "assets/imperial_fists_stage_3_active.png",
+      "ratio": 0.7201834862385321
+    },
+    "Imperial Fists|3|ruined": {
+      "src": "assets/imperial_fists_stage_3_ruined.png",
+      "ratio": 0.7142857142857143
+    },
+    "Imperial Knights|1|active": {
+      "src": "assets/imperial_knights_stage_1_active.png",
+      "ratio": 0.546617915904936
+    },
+    "Imperial Knights|1|ruined": {
+      "src": "assets/imperial_knights_stage_1_ruined.png",
+      "ratio": 0.5206463195691203
+    },
+    "Imperial Knights|2|active": {
+      "src": "assets/imperial_knights_stage_2_active.png",
+      "ratio": 0.5403624382207578
+    },
+    "Imperial Knights|2|ruined": {
+      "src": "assets/imperial_knights_stage_2_ruined.png",
+      "ratio": 0.5272435897435898
+    },
+    "Imperial Knights|3|active": {
+      "src": "assets/imperial_knights_stage_3_active.png",
+      "ratio": 0.5898203592814372
+    },
+    "Imperial Knights|3|ruined": {
+      "src": "assets/imperial_knights_stage_3_ruined.png",
+      "ratio": 0.5799701046337817
+    },
+    "Iron Hands|1|active": {
+      "src": "assets/iron_hands_stage_1_active.png",
+      "ratio": 0.6143790849673203
+    },
+    "Iron Hands|1|ruined": {
+      "src": "assets/iron_hands_stage_1_ruined.png",
+      "ratio": 0.5593495934959349
+    },
+    "Iron Hands|2|active": {
+      "src": "assets/iron_hands_stage_2_active.png",
+      "ratio": 0.6373626373626373
+    },
+    "Iron Hands|2|ruined": {
+      "src": "assets/iron_hands_stage_2_ruined.png",
+      "ratio": 0.6
+    },
+    "Iron Hands|3|active": {
+      "src": "assets/iron_hands_stage_3_active.png",
+      "ratio": 0.7604327666151468
+    },
+    "Iron Hands|3|ruined": {
+      "src": "assets/iron_hands_stage_3_ruined.png",
+      "ratio": 0.7134146341463414
+    },
+    "Necrons|1|active": {
+      "src": "assets/necrons_stage_1_active.png",
+      "ratio": 0.6938775510204082
+    },
+    "Necrons|1|ruined": {
+      "src": "assets/necrons_stage_1_ruined.png",
+      "ratio": 0.7017543859649122
+    },
+    "Necrons|2|active": {
+      "src": "assets/necrons_stage_2_active.png",
+      "ratio": 0.6547231270358306
+    },
+    "Necrons|2|ruined": {
+      "src": "assets/necrons_stage_2_ruined.png",
+      "ratio": 0.6421725239616614
+    },
+    "Necrons|3|active": {
+      "src": "assets/necrons_stage_3_active.png",
+      "ratio": 0.7138364779874213
+    },
+    "Necrons|3|ruined": {
+      "src": "assets/necrons_stage_3_ruined.png",
+      "ratio": 0.7604501607717041
+    },
+    "Orks|1|active": {
+      "src": "assets/orks_stage_1_active.png",
+      "ratio": 0.5714285714285714
+    },
+    "Orks|1|ruined": {
+      "src": "assets/orks_stage_1_ruined.png",
+      "ratio": 0.5171821305841925
+    },
+    "Orks|2|active": {
+      "src": "assets/orks_stage_2_active.png",
+      "ratio": 0.5470692717584369
+    },
+    "Orks|2|ruined": {
+      "src": "assets/orks_stage_2_ruined.png",
+      "ratio": 0.4588235294117647
+    },
+    "Orks|3|active": {
+      "src": "assets/orks_stage_3_active.png",
+      "ratio": 0.6067073170731707
+    },
+    "Orks|3|ruined": {
+      "src": "assets/orks_stage_3_ruined.png",
+      "ratio": 0.5571847507331378
+    },
+    "Raven Guard|1|active": {
+      "src": "assets/raven_guard_stage_1_active.png",
+      "ratio": 0.6104746317512275
+    },
+    "Raven Guard|1|ruined": {
+      "src": "assets/raven_guard_stage_1_ruined.png",
+      "ratio": 0.6097560975609756
+    },
+    "Raven Guard|2|active": {
+      "src": "assets/raven_guard_stage_2_active.png",
+      "ratio": 0.5824175824175825
+    },
+    "Raven Guard|2|ruined": {
+      "src": "assets/raven_guard_stage_2_ruined.png",
+      "ratio": 0.5849056603773585
+    },
+    "Raven Guard|3|active": {
+      "src": "assets/raven_guard_stage_3_active.png",
+      "ratio": 0.6434108527131783
+    },
+    "Raven Guard|3|ruined": {
+      "src": "assets/raven_guard_stage_3_ruined.png",
+      "ratio": 0.6348228043143297
+    },
+    "Salamanders|1|active": {
+      "src": "assets/salamanders_stage_1_active.png",
+      "ratio": 0.5986509274873525
+    },
+    "Salamanders|1|ruined": {
+      "src": "assets/salamanders_stage_1_ruined.png",
+      "ratio": 0.5816326530612245
+    },
+    "Salamanders|2|active": {
+      "src": "assets/salamanders_stage_2_active.png",
+      "ratio": 0.6080645161290322
+    },
+    "Salamanders|2|ruined": {
+      "src": "assets/salamanders_stage_2_ruined.png",
+      "ratio": 0.6084142394822006
+    },
+    "Salamanders|3|active": {
+      "src": "assets/salamanders_stage_3_active.png",
+      "ratio": 0.8006329113924051
+    },
+    "Salamanders|3|ruined": {
+      "src": "assets/salamanders_stage_3_ruined.png",
+      "ratio": 0.7674050632911392
+    },
+    "Adepta Sororitas|1|active": {
+      "src": "assets/sororitas_stage_1_active.png",
+      "ratio": 1.2354368932038835
+    },
+    "Adepta Sororitas|1|ruined": {
+      "src": "assets/sororitas_stage_1_ruined.png",
+      "ratio": 1.2718446601941749
+    },
+    "Adepta Sororitas|2|active": {
+      "src": "assets/sororitas_stage_2_active.png",
+      "ratio": 0.9141856392294221
+    },
+    "Adepta Sororitas|2|ruined": {
+      "src": "assets/sororitas_stage_2_ruined.png",
+      "ratio": 0.9143356643356644
+    },
+    "Adepta Sororitas|3|active": {
+      "src": "assets/sororitas_stage_3_active.png",
+      "ratio": 0.9003496503496503
+    },
+    "Adepta Sororitas|3|ruined": {
+      "src": "assets/sororitas_stage_3_ruined.png",
+      "ratio": 0.9144851657940664
+    },
+    "Space Marines|1|active": {
+      "src": "assets/space_marines_stage_1_active.png",
+      "ratio": 0.5869565217391305
+    },
+    "Space Marines|1|ruined": {
+      "src": "assets/space_marines_stage_1_ruined.png",
+      "ratio": 0.5780730897009967
+    },
+    "Space Marines|2|active": {
+      "src": "assets/space_marines_stage_2_active.png",
+      "ratio": 0.6122778675282714
+    },
+    "Space Marines|2|ruined": {
+      "src": "assets/space_marines_stage_2_ruined.png",
+      "ratio": 0.5596184419713831
+    },
+    "Space Marines|3|active": {
+      "src": "assets/space_marines_stage_3_active.png",
+      "ratio": 0.6945736434108527
+    },
+    "Space Marines|3|ruined": {
+      "src": "assets/space_marines_stage_3_ruined.png",
+      "ratio": 0.7104851330203443
+    },
+    "Space Wolves|1|active": {
+      "src": "assets/space_wolves_stage_1_active.png",
+      "ratio": 0.6241258741258742
+    },
+    "Space Wolves|1|ruined": {
+      "src": "assets/space_wolves_stage_1_ruined.png",
+      "ratio": 0.5986277873070326
+    },
+    "Space Wolves|2|active": {
+      "src": "assets/space_wolves_stage_2_active.png",
+      "ratio": 0.6051779935275081
+    },
+    "Space Wolves|2|ruined": {
+      "src": "assets/space_wolves_stage_2_ruined.png",
+      "ratio": 0.584
+    },
+    "Space Wolves|3|active": {
+      "src": "assets/space_wolves_stage_3_active.png",
+      "ratio": 0.7317829457364341
+    },
+    "Space Wolves|3|ruined": {
+      "src": "assets/space_wolves_stage_3_ruined.png",
+      "ratio": 0.7202472952086554
+    },
+    "T’au Empire|1|active": {
+      "src": "assets/tau_empire_stage_1_active.png",
+      "ratio": 0.505338078291815
+    },
+    "T’au Empire|1|ruined": {
+      "src": "assets/tau_empire_stage_1_ruined.png",
+      "ratio": 0.5078809106830122
+    },
+    "T’au Empire|2|active": {
+      "src": "assets/tau_empire_stage_2_active.png",
+      "ratio": 0.5354330708661418
+    },
+    "T’au Empire|2|ruined": {
+      "src": "assets/tau_empire_stage_2_ruined.png",
+      "ratio": 0.5015822784810127
+    },
+    "T’au Empire|3|active": {
+      "src": "assets/tau_empire_stage_3_active.png",
+      "ratio": 0.6224188790560472
+    },
+    "T’au Empire|3|ruined": {
+      "src": "assets/tau_empire_stage_3_ruined.png",
+      "ratio": 0.5659025787965616
+    },
+    "Thousand Sons|1|active": {
+      "src": "assets/thousand_sons_stage_1_active.png",
+      "ratio": 0.6427184466019418
+    },
+    "Thousand Sons|1|ruined": {
+      "src": "assets/thousand_sons_stage_1_ruined.png",
+      "ratio": 0.6416184971098265
+    },
+    "Thousand Sons|2|active": {
+      "src": "assets/thousand_sons_stage_2_active.png",
+      "ratio": 0.5503472222222222
+    },
+    "Thousand Sons|2|ruined": {
+      "src": "assets/thousand_sons_stage_2_ruined.png",
+      "ratio": 0.5296052631578947
+    },
+    "Thousand Sons|3|active": {
+      "src": "assets/thousand_sons_stage_3_active.png",
+      "ratio": 0.666098807495741
+    },
+    "Thousand Sons|3|ruined": {
+      "src": "assets/thousand_sons_stage_3_ruined.png",
+      "ratio": 0.5517241379310345
+    },
+    "Tyranids|1|active": {
+      "src": "assets/tyranids_stage_1_active.png",
+      "ratio": 0.5374592833876222
+    },
+    "Tyranids|1|ruined": {
+      "src": "assets/tyranids_stage_1_ruined.png",
+      "ratio": 0.527363184079602
+    },
+    "Tyranids|2|active": {
+      "src": "assets/tyranids_stage_2_active.png",
+      "ratio": 0.5989847715736041
+    },
+    "Tyranids|2|ruined": {
+      "src": "assets/tyranids_stage_2_ruined.png",
+      "ratio": 0.5432937181663837
+    },
+    "Tyranids|3|active": {
+      "src": "assets/tyranids_stage_3_active.png",
+      "ratio": 0.5880597014925373
+    },
+    "Tyranids|3|ruined": {
+      "src": "assets/tyranids_stage_3_ruined.png",
+      "ratio": 0.532258064516129
+    },
+    "Ultramarines|1|active": {
+      "src": "assets/ultramarines_stage_1_active.png",
+      "ratio": 0.6092150170648464
+    },
+    "Ultramarines|1|ruined": {
+      "src": "assets/ultramarines_stage_1_ruined.png",
+      "ratio": 0.5857385398981324
+    },
+    "Ultramarines|2|active": {
+      "src": "assets/ultramarines_stage_2_active.png",
+      "ratio": 0.6715210355987055
+    },
+    "Ultramarines|2|ruined": {
+      "src": "assets/ultramarines_stage_2_ruined.png",
+      "ratio": 0.5955056179775281
+    },
+    "Ultramarines|3|active": {
+      "src": "assets/ultramarines_stage_3_active.png",
+      "ratio": 0.6863354037267081
+    },
+    "Ultramarines|3|ruined": {
+      "src": "assets/ultramarines_stage_3_ruined.png",
+      "ratio": 0.6677018633540373
+    },
+    "Leagues of Votann|1|active": {
+      "src": "assets/votann_stage_1_active.png",
+      "ratio": 0.5850091407678245
+    },
+    "Leagues of Votann|1|ruined": {
+      "src": "assets/votann_stage_1_ruined.png",
+      "ratio": 0.5440414507772021
+    },
+    "Leagues of Votann|2|active": {
+      "src": "assets/votann_stage_2_active.png",
+      "ratio": 0.5414634146341464
+    },
+    "Leagues of Votann|2|ruined": {
+      "src": "assets/votann_stage_2_ruined.png",
+      "ratio": 0.5269168026101142
+    },
+    "Leagues of Votann|3|active": {
+      "src": "assets/votann_stage_3_active.png",
+      "ratio": 0.5458392101551481
+    },
+    "Leagues of Votann|3|ruined": {
+      "src": "assets/votann_stage_3_ruined.png",
+      "ratio": 0.5294117647058824
+    },
+    "White Scars|1|active": {
+      "src": "assets/white_scars_stage_1_active.png",
+      "ratio": 0.6268656716417911
+    },
+    "White Scars|1|ruined": {
+      "src": "assets/white_scars_stage_1_ruined.png",
+      "ratio": 0.6153846153846154
+    },
+    "White Scars|2|active": {
+      "src": "assets/white_scars_stage_2_active.png",
+      "ratio": 0.6432078559738135
+    },
+    "White Scars|2|ruined": {
+      "src": "assets/white_scars_stage_2_ruined.png",
+      "ratio": 0.5754098360655737
+    },
+    "White Scars|3|active": {
+      "src": "assets/white_scars_stage_3_active.png",
+      "ratio": 0.6886792452830188
+    },
+    "White Scars|3|ruined": {
+      "src": "assets/white_scars_stage_3_ruined.png",
+      "ratio": 0.6347962382445141
+    },
+    "World Eaters|1|active": {
+      "src": "assets/world_eaters_stage_1_active.png",
+      "ratio": 0.551056338028169
+    },
+    "World Eaters|1|ruined": {
+      "src": "assets/world_eaters_stage_1_ruined.png",
+      "ratio": 0.5448154657293497
+    },
+    "World Eaters|2|active": {
+      "src": "assets/world_eaters_stage_2_active.png",
+      "ratio": 0.5622775800711743
+    },
+    "World Eaters|2|ruined": {
+      "src": "assets/world_eaters_stage_2_ruined.png",
+      "ratio": 0.49498327759197325
+    },
+    "World Eaters|3|active": {
+      "src": "assets/world_eaters_stage_3_active.png",
+      "ratio": 0.6629570747217806
+    },
+    "World Eaters|3|ruined": {
+      "src": "assets/world_eaters_stage_3_ruined.png",
+      "ratio": 0.6214953271028038
+    },
+    "Harlequins|1|active": {
+      "src": "assets/aeldari_stage_1_active.png",
+      "ratio": 0.5795246800731262
+    },
+    "Harlequins|1|ruined": {
+      "src": "assets/aeldari_stage_1_ruined.png",
+      "ratio": 0.575591985428051
+    },
+    "Harlequins|2|active": {
+      "src": "assets/aeldari_stage_2_active.png",
+      "ratio": 0.5389948006932409
+    },
+    "Harlequins|2|ruined": {
+      "src": "assets/aeldari_stage_2_ruined.png",
+      "ratio": 0.5268630849220104
+    },
+    "Harlequins|3|active": {
+      "src": "assets/aeldari_stage_3_active.png",
+      "ratio": 0.703125
+    },
+    "Harlequins|3|ruined": {
+      "src": "assets/aeldari_stage_3_ruined.png",
+      "ratio": 0.6176470588235294
+    },
+    "Ynnari|1|active": {
+      "src": "assets/aeldari_stage_1_active.png",
+      "ratio": 0.5795246800731262
+    },
+    "Ynnari|1|ruined": {
+      "src": "assets/aeldari_stage_1_ruined.png",
+      "ratio": 0.575591985428051
+    },
+    "Ynnari|2|active": {
+      "src": "assets/aeldari_stage_2_active.png",
+      "ratio": 0.5389948006932409
+    },
+    "Ynnari|2|ruined": {
+      "src": "assets/aeldari_stage_2_ruined.png",
+      "ratio": 0.5268630849220104
+    },
+    "Ynnari|3|active": {
+      "src": "assets/aeldari_stage_3_active.png",
+      "ratio": 0.703125
+    },
+    "Ynnari|3|ruined": {
+      "src": "assets/aeldari_stage_3_ruined.png",
+      "ratio": 0.6176470588235294
+    }
+  }
+}

@@ -1,0 +1,105 @@
+name: Season 2 Practice Atlas
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: 'Choose publish, check, arm, or live'
+        required: true
+        type: choice
+        options: [publish, check, arm, live]
+        default: publish
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+concurrency:
+  group: season-2-practice
+  cancel-in-progress: false
+permissions: {}
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'schedule' || vars.ATLAS_SYNC == 'ON')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    outputs:
+      deploy: ${{ steps.operation.outputs.deploy == 'true' && (steps.operation.outputs.operation == 'publish' || steps.commit.outputs.changed == 'true') }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: operation
+        name: Select operation
+        env:
+          OP: ${{ inputs.operation || 'live' }}
+          ENABLED: ${{ vars.ATLAS_SYNC }}
+        run: |
+          set -eu
+          if [ "$GITHUB_REPOSITORY" != "blake6391/season-2-practice" ]; then echo "Wrong repository: rehearsal deployment refused."; exit 1; fi
+          case "$OP" in publish|check|arm|live) ;; *) exit 1;; esac
+          if [ "$OP" = live ] && [ "$ENABLED" != ON ]; then echo 'Live synchronization is disabled.'; exit 1; fi
+          echo "operation=$OP" >> "$GITHUB_OUTPUT"
+          if [ "$OP" = check ]; then echo 'deploy=false' >> "$GITHUB_OUTPUT"; else echo 'deploy=true' >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-python@v5
+        if: steps.operation.outputs.operation != 'publish'
+        with:
+          python-version: '3.12'
+      - name: Install reader dependencies
+        if: steps.operation.outputs.operation != 'publish'
+        run: python -m pip install -r tools/requirements.txt
+      - name: Verify engine
+        if: steps.operation.outputs.operation != 'publish'
+        run: python tools/test_engine.py
+      - name: Read Google and validate snapshot
+        if: steps.operation.outputs.operation != 'publish'
+        env:
+          GOOGLE_READER_JSON: ${{ secrets.GOOGLE_READER_JSON }}
+          ATLAS_SHEET_ID: ${{ vars.ATLAS_SHEET_ID }}
+          ATLAS_PHOTO_FOLDER_ID: ${{ vars.ATLAS_PHOTO_FOLDER_ID }}
+          ATLAS_PUBLIC_APPROVED: ${{ vars.ATLAS_PUBLIC_APPROVED }}
+          OP: ${{ steps.operation.outputs.operation }}
+        run: python tools/sync.py "$OP"
+      - id: commit
+        name: Commit only validated public campaign files
+        if: steps.operation.outputs.operation == 'arm' || steps.operation.outputs.operation == 'live'
+        run: |
+          set -eu
+          git config user.name 'Vesperan synchronization'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- site/campaign.json site/photos
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update validated Season 2 Practice snapshot'
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Verify site before packaging
+        if: steps.operation.outputs.deploy == 'true' && (steps.operation.outputs.operation == 'publish' || steps.commit.outputs.changed == 'true')
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          s=pathlib.Path('site'); c=json.loads((s/'campaign.json').read_text()); assert c['schema']==1
+          assert (s/'index.html').is_file() and (s/'atlas.js').is_file()
+          a=json.loads((s/'assets/architecture-manifest.json').read_text())
+          assert len(a['assets'])==216 and all((s/v['src']).is_file() for v in a['assets'].values())
+          for ps in c['photos'].values():
+              for p in ps: assert (s/p['url']).is_file()
+          PY
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.operation.outputs.deploy == 'true' && (steps.operation.outputs.operation == 'publish' || steps.commit.outputs.changed == 'true')
+        with:
+          path: site
+  deploy:
+    needs: prepare
+    if: needs.prepare.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy validated site
+        id: deployment
+        uses: actions/deploy-pages@v4

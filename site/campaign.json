@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "armed": false,
+  "revision": "year-zero",
+  "games": [],
+  "territories": {
+    "P01": {
+      "status": "unclaimed",
+      "factions": [],
+      "history": []
+    },
+    "P02": {
+      "status": "unclaimed",
+      "factions": [],
+      "history": []
+    },
+    "P03": {
+      "status": "unclaimed",
+      "factions": [],
+      "history": []
+    },
+    "M01": {
+      "status": "unclaimed",
+      "factions": [],
+      "history": []
+    },
+    "M02": {
+      "status": "unclaimed",
+      "factions": [],
+      "history": []
+    },
+    "M03": {
+      "status": "unclaimed",
+      "factions": [],
+      "history": []
+    },
+    "M04": {
+      "status": "unclaimed",
+      "factions": [],
+      "history": []
+    },
+    "T01": {
+      "status": "unclaimed",
+      "factions": [],
+      "history": []
+    },
+    "T02": {
+      "status": "unclaimed",
+      "factions": [],
+      "history": []
+    },
+    "T03": {
+      "status": "unclaimed",
+      "factions": [],
+      "history": []
+    },
+    "Q01": {
+      "status": "unclaimed",
+      "factions": [],
+      "history": []
+    },
+    "Q02": {
+      "status": "unclaimed",
+      "factions": [],
+      "history": []
+    },
+    "Q03": {
+      "status": "unclaimed",
+      "factions": [],
+      "history": []
+    }
+  },
+  "photos": {}
+}
