@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "armed": true,
-  "revision": "e4d83f6de2eb1ba5d62b679c",
+  "revision": "33e70ff0200d963954919ac8",
   "games": [
     {
       "id": "001",
@@ -44,6 +44,20 @@
       "sequence": 3,
       "phase": "Season II",
       "site": "M03"
+    },
+    {
+      "id": "004",
+      "a": "sons",
+      "b": "guard",
+      "pa": "Brian",
+      "pb": "Garrett",
+      "sa": 94,
+      "sb": 75,
+      "size": "1000",
+      "date": "1/4",
+      "sequence": 4,
+      "phase": "Season II",
+      "site": "M04"
     }
   ],
   "territories": {
@@ -216,9 +230,55 @@
       ]
     },
     "M04": {
-      "status": "unclaimed",
-      "factions": [],
-      "history": []
+      "status": "occupied",
+      "factions": [
+        "Thousand Sons"
+      ],
+      "history": [
+        {
+          "status": "occupied",
+          "factions": [
+            "Thousand Sons"
+          ],
+          "date": "1/4",
+          "source": "Battle 004",
+          "notes": "Brian (Thousand Sons) defeated Garrett (Astra Militarum) 94–75 (1000). Battlefield: Bastion IX. Thousand Sons claims unoccupied ground. Placement: New front.",
+          "chronicle": "",
+          "point": {
+            "x": 235,
+            "y": 165
+          },
+          "participants": [
+            "Thousand Sons",
+            "Astra Militarum"
+          ],
+          "score": [
+            94,
+            75
+          ],
+          "size": "1000",
+          "sites": [
+            {
+              "id": "M04-004",
+              "faction": "Thousand Sons",
+              "stage": 1,
+              "builtAt": 4,
+              "condition": "active",
+              "wins": 1,
+              "x": 67,
+              "y": 333
+            }
+          ],
+          "sequence": 4,
+          "active_ids": [
+            "sons"
+          ],
+          "local_wins": {
+            "sons": 1
+          },
+          "invader_streak": 0
+        }
+      ]
     },
     "T01": {
       "status": "unclaimed",
@@ -328,6 +388,24 @@
       {
         "url": "photos/003-1b7a61511abdec0e7a4e.jpg",
         "caption": "Battle 3 · Photograph 8"
+      }
+    ],
+    "Battle 004": [
+      {
+        "url": "photos/004-225f84ae787612834cdc.jpg",
+        "caption": "Battle 4 · Photograph 1"
+      },
+      {
+        "url": "photos/004-1f7dbd4531e9e9294f6d.jpg",
+        "caption": "Battle 4 · Photograph 2"
+      },
+      {
+        "url": "photos/004-d9809eafcfd7395d250c.jpg",
+        "caption": "Battle 4 · Photograph 3"
+      },
+      {
+        "url": "photos/004-7e2309fb1c1d047c06ff.jpg",
+        "caption": "Battle 4 · Photograph 4"
       }
     ]
   }
