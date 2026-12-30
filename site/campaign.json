@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "armed": true,
-  "revision": "33e70ff0200d963954919ac8",
+  "revision": "2bca58fe39d508bae99c4839",
   "games": [
     {
       "id": "001",
@@ -56,6 +56,20 @@
       "size": "1000",
       "date": "1/4",
       "sequence": 4,
+      "phase": "Season II",
+      "site": "M04"
+    },
+    {
+      "id": "005",
+      "a": "sons",
+      "b": "guard",
+      "pa": "Brian",
+      "pb": "Garrett",
+      "sa": 73,
+      "sb": 47,
+      "size": "2000",
+      "date": "1/5",
+      "sequence": 5,
       "phase": "Season II",
       "site": "M04"
     }
@@ -277,6 +291,59 @@
             "sons": 1
           },
           "invader_streak": 0
+        },
+        {
+          "status": "occupied",
+          "factions": [
+            "Thousand Sons"
+          ],
+          "date": "1/5",
+          "source": "Battle 005",
+          "notes": "Brian (Thousand Sons) defeated Garrett (Astra Militarum) 73–47 (2000). Battlefield: The Rampart Gate. Thousand Sons retains control. Placement: Established theatre.",
+          "chronicle": "",
+          "point": {
+            "x": 650,
+            "y": 240
+          },
+          "participants": [
+            "Thousand Sons",
+            "Astra Militarum"
+          ],
+          "score": [
+            73,
+            47
+          ],
+          "size": "2000",
+          "sites": [
+            {
+              "id": "M04-004",
+              "faction": "Thousand Sons",
+              "stage": 1,
+              "builtAt": 4,
+              "condition": "active",
+              "wins": 1,
+              "x": 67,
+              "y": 333
+            },
+            {
+              "id": "M04-005",
+              "faction": "Thousand Sons",
+              "stage": 2,
+              "builtAt": 5,
+              "condition": "active",
+              "wins": 2,
+              "x": 672,
+              "y": 345
+            }
+          ],
+          "sequence": 5,
+          "active_ids": [
+            "sons"
+          ],
+          "local_wins": {
+            "sons": 2
+          },
+          "invader_streak": 0
         }
       ]
     },
@@ -406,6 +473,24 @@
       {
         "url": "photos/004-7e2309fb1c1d047c06ff.jpg",
         "caption": "Battle 4 · Photograph 4"
+      }
+    ],
+    "Battle 005": [
+      {
+        "url": "photos/005-88f08e9f0896d14ce660.jpg",
+        "caption": "Battle 5 · Photograph 1"
+      },
+      {
+        "url": "photos/005-8a10b3af7c571d09e03f.jpg",
+        "caption": "Battle 5 · Photograph 2"
+      },
+      {
+        "url": "photos/005-2b62fd2a6463366e58c1.jpg",
+        "caption": "Battle 5 · Photograph 3"
+      },
+      {
+        "url": "photos/005-32d1212d4a9b72f10036.jpg",
+        "caption": "Battle 5 · Photograph 4"
       }
     ]
   }
